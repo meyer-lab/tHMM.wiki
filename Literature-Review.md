@@ -4,3 +4,7 @@ A place to store relevant journal papers and other literature concerning this pr
 
 - A variational Bayesian EM with smoothed probabilities algorithm for hidden Markov trees (HMT) is proposed for incomplete tree structured data. The full posterior of the HMT parameters is determined and the underflow problems associated with previous algorithms are eliminated. Example results for the prediction of the types of cells in real stem cell lineage trees are presented.
 
+## Papers cited in grant
+- Bykova,  N.A.,  Favorov,  A.V.  &  Mironov,  A.A.  Hidden  Markov  models  for  evolution  and  comparative genomics analysis. PLoS One8, e65012 (2013).
+https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0065012
+
