@@ -7,4 +7,7 @@ A place to store relevant journal papers and other literature concerning this pr
 ## Papers cited in grant
 - Bykova,  N.A.,  Favorov,  A.V.  &  Mironov,  A.A.  Hidden  Markov  models  for  evolution  and  comparative genomics analysis. PLoS One8, e65012 (2013).
 https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0065012
+- Olariu, V. et al. Modified variational Bayes EM estimation of hidden Markov tree model of cell lineages. Bioinformatics25, 2824-2830 (2009).
+https://academic.oup.com/bioinformatics/article/25/21/2824/225453
+
 
