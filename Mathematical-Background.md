@@ -5,7 +5,7 @@ Maximum Likelihood Estimation and Fitting and some \LaTeX tips:
 - (read) https://www.overleaf.com/read/zknhqrvbmwxx
 - (write) https://www.overleaf.com/4613729765tqmsjgdpxrgg
 
-Hidden Markov Models and Conditional Probability:
+Hidden Markov Models and Bayesian Networks:
 - (read) https://www.overleaf.com/read/jbzysmvbxndk
 - (write) https://www.overleaf.com/4693114956rsvrkqytsrvv
 
