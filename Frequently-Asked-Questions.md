@@ -4,6 +4,7 @@ Q1: We just wanted to know what the project workflow would look like. We were th
 3. We then use those learned parameters to be able to generate new trees. 
 - our trees would have to stored in some form of an array, where it holds data for the start and end times of the lives of the cells, the event at the end time (division or death), and a pointer to its parent
 4. Furthermore, we could validate our old data with the generated new trees. 
+- design or find some distance metric to see how "far" apart two trees are (if this is even a valid thing to do)
 5. Learning these parameters is also important because we can then begin to model heterogeneity by seeing what cells or cancer cell lines correspond to what parameters. 
 6. Ultimately, we would  take our generated data and our collected real data as input for our HMM. Our HMM has two hidden states (K=2 discrete states), **resistant** to drug or **not resistant** to drug. Our observed states or emissions would be just the passage of time(?) or an segmented image of the cell at each time point from frames of a video or a sequence of timed photos, or the value of some biomarker at some time point (some fluorescence intensity).
 7. Using the HMM, we can then 
