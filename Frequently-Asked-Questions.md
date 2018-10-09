@@ -11,7 +11,7 @@ Q1: We just wanted to know what the project workflow would look like. We were th
 - Our observed states or emissions would be just the passage of time(?) or an segmented image of the cell at each time point from frames of a video or a sequence of timed photos, or the value of some biomarker at some time point (some fluorescence intensity).
 7. Using the HMM, we can then 
 - **learn (or teach?)** our model: to find out the parameters for the HMM given a sequence of observations, and a number of hidden states;
-- **evaluate** our model: by finding the probability (more accurately, the likelihood) that our model generates a sequence of observations given a sequence of observations; 
+- **evaluate** our model: by finding the probability (or the likelihood) that our model generates a sequence of observations given a sequence of observations; 
 - **decode** our model: to find the most probable sequence of hidden states given a sequence of observations;
 - **predict**: find out the next observation or the next sequence of observations given a sequence of observations.
 8. Validate our model using a real experiment with controlled cell lines and known drug responses.
