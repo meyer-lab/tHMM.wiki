@@ -9,7 +9,7 @@ Hidden Markov Models and Bayesian Networks:
 - (read) https://www.overleaf.com/read/jbzysmvbxndk
 - (write) https://www.overleaf.com/4693114956rsvrkqytsrvv
 - https://github.com/shak360/UCLA-BE188-Meyer-2018-Winter-Assignments/blob/master/7-week/week-7-hmms-shak360/Week7-HMMs.ipynb
--- An old Jupyter Notebook describing HMMs on time series data. It includes some poorly written code, but can help in elucidating some key points about HMMs.
+** An old Jupyter Notebook describing HMMs on time series data. It includes some poorly written code, but can help in elucidating some key points about HMMs.
 
 Expectation Maximization and the Baum-Welch Algorithm
 - (read) https://www.overleaf.com/read/fdnkkqscddzf
