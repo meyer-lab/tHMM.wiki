@@ -20,5 +20,5 @@ We were thinking it starts with
 ## Q2: How many cells will we be dealing with? Are we going to be dealing with data on the scale of hundreds of thousands of cells or tens of cells?
 - Will help wet lab team know how they should capture their data
 
-## Q3: What are the specific cell measurements we plan on obtaining in order to determine each cell's lifespan and parent?
+## Q3: (a) What are the specific cell measurements we plan on obtaining in order to determine each cell's lifespan and parent? (b) If analyzing frames of images for each cell, is there a software that can analyze each image of a cell and provide time frames of its longevity, as well as provide which cell numbers it divided into?
 
