@@ -1,4 +1,5 @@
-###Q1: We just wanted to know what the project workflow would look like. We were thinking it starts with 
+## Q1: We just wanted to know what the project workflow would look like. 
+We were thinking it starts with 
 1. example data (lineage trees from real data). 
 2. We then feed the data into MLE to find the parameters of the Gompertz distribution (R, lambda, determines cell lifetime) and Bernoulli distribution (theta, chance of division vs. death). 
 3. We then use those learned parameters to be able to generate new trees. 
@@ -16,8 +17,8 @@
 - **predict**: find out the next observation or the next sequence of observations given a sequence of observations.
 8. Validate our model using a real experiment with controlled cell lines and known drug responses.
 
-###Q2: How many cells will we be dealing with? Are we going to be dealing with data on the scale of hundreds of thousands of cells or tens of cells?
+## Q2: How many cells will we be dealing with? Are we going to be dealing with data on the scale of hundreds of thousands of cells or tens of cells?
 - Will help wet lab team know how they should capture their data
 
-###Q3: What are the specific cell measurements we plan on obtaining in order to determine each cell's lifespan and parent?
+## Q3: What are the specific cell measurements we plan on obtaining in order to determine each cell's lifespan and parent?
 
