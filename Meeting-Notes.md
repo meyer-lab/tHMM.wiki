@@ -106,3 +106,41 @@ o	But the Viterbi you have to have an order
 •	You could consider one branch, think of it as linear, and move on to the next one
 
 •	The hiddens are conditionally independent so we don’t have to worry about them
+
+WEEK 4 MEETING MEYER
+10/24/18 Meyer meeting
+•	Goodness of fit metrics
+o	akaike information criterion or bayseian information criterion
+	statistical metric for what would be the most justified state number (not necessarily indicative of biological states)
+•	gold standard is to assess cell number, like protein assay for number of cells
+•	the length of the apoptosis is also another parameter , as well is the length of time of division
+•	try to get confluency to 90%
+•	change media on Friday, and start imaging on Friday
+•	200k total, 100k of each type into a well of the 6 well. 
+•	Can image 6 different plates at the same time
+•	Cell trace dye: 
+o	1. Trypsinize
+o	2. Count -> Passage
+o	3. Dye H1299
+o	Seed your experiment and leave overnight (and start imaging next day)
+o	Image
+•	Do this without drug, and add dilution curve of the drug to add it to different wells
+•	Week 6 Monday do egfr stuff, or maybe mid next week. After successfully run through this, then think about the next stuff
+•	Cell Tracker GREEN CMFDA
+o	There is a protocol online (makes cells green)
+•	Viterbi is influenced by the daughter 
+o	Hidden states given an observation sequence
+•	Just finished one
+o	Has a main class and secondary class
+o	Have divide and die function for simulate data
+o	Have a plotting function that fails 
+•	Shakthi is gonna do mle (estimating the parameters given an observed tree)
+•	Adam is gonna do units tests
+•	Figure out a routine to put images into usable data. 
+•	Image for  a default of 72 hours (not really going to be deep trees)
+•	We can do a 10cm dish if we wanted, but is harder to analyze because images are much bigger
+•	This week: get up to date on microscope and cells
+•	CellProfiler is a program
+•	Phylogeny in literature: Using MLE to make an inference about the tree 
+o	You would just measure the genotype if you wanted to know the species, not ML
+
