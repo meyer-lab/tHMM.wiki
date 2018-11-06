@@ -14,3 +14,7 @@ Expectation Maximization and the Baum-Welch Algorithm
 - (read) https://www.overleaf.com/read/fdnkkqscddzf
 - (write) https://www.overleaf.com/4935948347jmpfrrbqpwkp
 
+tree Hidden Markov Model as a Bayesian Network (figure):
+- (read) https://www.overleaf.com/read/dnffdhctfsjx
+- (write) https://www.overleaf.com/6347433433ytfjkvkvmkcd
+
