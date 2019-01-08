@@ -18,6 +18,10 @@ tree Hidden Markov Model as a Bayesian Network (figure):
 - (read) https://www.overleaf.com/read/dnffdhctfsjx
 - (write) https://www.overleaf.com/6347433433ytfjkvkvmkcd
 
+FINAL:
+- (read) https://www.overleaf.com/read/qtzywnkhgrxq
+- (write) https://www.overleaf.com/5852244438kxhgccktjwnd
+
 Biorender Figures:
 - User: shak360 (at) ucla (dot) edu
 - Pass: "PI"Rocks""one as a number"
